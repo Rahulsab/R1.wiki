@@ -9,10 +9,14 @@
 
 
 [Some pics of goa]
-(https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)
+(https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)   
+
+https://www.google.com/imgres?imgurl=https%3A%2F%2Fassets.traveltriangle.com%2Fblog%2Fwp-content%2Fuploads%2F2015%2F12%2Fshutterstock_700.jpg&imgrefurl=https%3A%2F%2Ftraveltriangle.com%2Fblog%2Fbeaches-in-north-goa%2F&tbnid=SJKkh3ksHT6JBM&vet=12ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMygKegUIARDbAQ..i&docid=6lLCcJqexKF3HM&w=700&h=467&q=goa%20beach%20pics&ved=2ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMygKegUIARDbAQ
 
 
-[link](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftimesofindia.indiatimes.com%2Ftravel%2Fdestinations%2Fgoa-beaches-to-reopen-for-swimming-from-november-1%2Fas66446244.cms&psig=AOvVaw04_dZKn441vDSDKsvCYCaj&ust=1610696635751000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjj5tr2mu4CFQAAAAAdAAAAABAc)
+
+
+
 
 ### With besties😘
 * Sagar
