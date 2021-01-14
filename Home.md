@@ -12,7 +12,8 @@
 (https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)   
 
 [link](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia.timeout.com%2Fimages%2F105262720%2Fimage.jpg&imgrefurl=https%3A%2F%2Fwww.timeout.com%2Fgoa%2Fthings-to-do%2Fbest-beaches-in-goa&tbnid=ytLpE29thMTJaM&vet=12ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMygHegUIARDVAQ..i&docid=lugeCfnnQuQy4M&w=2048&h=1536&q=goa%20beach%20pics&ved=2ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMygHegUIARDVAQ)
-
+ 
+[pics](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimage.shutterstock.com%2Fimage-photo%2Fgoa-beach-india-260nw-499828927.jpg&imgrefurl=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fgoa%2Bbeach&tbnid=sb3mufDt60ZNrM&vet=12ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMyhQegUIARCOAQ..i&docid=j-49yry73H_T4M&w=466&h=280&q=goa%20beach%20pics&ved=2ahUKEwik9uTX9pruAhWjTXwKHavSBM4QMyhQegUIARCOAQ)
 
 
 
