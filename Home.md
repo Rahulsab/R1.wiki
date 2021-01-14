@@ -8,7 +8,9 @@
 
 
 
-[Some pics of goa](https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)
+[Some pics of goa]
+(https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)
+[1](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftimesofindia.indiatimes.com%2Ftravel%2Fdestinations%2Fgoa-beaches-to-reopen-for-swimming-from-november-1%2Fas66446244.cms&psig=AOvVaw04_dZKn441vDSDKsvCYCaj&ust=1610696635751000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjj5tr2mu4CFQAAAAAdAAAAABAc)
 
 ### With besties😘
 * Sagar
