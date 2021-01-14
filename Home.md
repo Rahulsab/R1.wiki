@@ -6,7 +6,9 @@
 [Link](https://images.app.goo.gl/XYiyG3S4Lz1NfJfP7)
 
 
-![goa](https://www.google.com/url?sa=i&url=https%3A%2F%2Fonedayitinerary.com%2Fone-day-in-goa-itinerary%2F&psig=AOvVaw1PiB1rK0K4krc8s1p-fnlF&ust=1610697530869000&source=images&cd=vfe&ved=2ahUKEwjjz86C-pruAhVpgGMGHRUAAycQjRx6BAgAEAc)
+
+[goa](https://www.google.com/url?sa=i&url=https%3A%2F%2Fonedayitinerary.com%2Fone-day-in-goa-itinerary%2F&psig=AOvVaw1PiB1rK0K4krc8s1p-fnlF&ust=1610697530869000&source=images&cd=vfe&ved=2ahUKEwjjz86C-pruAhVpgGMGHRUAAycQjRx6BAgAEAc)
+
 
 [Some pics of goa]
 (https://images.app.goo.gl/tHFxkUA2TqUgTiJJ6)   
